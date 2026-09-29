@@ -2,7 +2,7 @@
 
 A full data analyst portfolio project from raw CSV to a deployed, filterable Streamlit app dashboard analyzing 10,500 hospital stays from 2023-2025 to uncover operational, financial, and patient-quality insights.
 
-**Access Live Dashboard:** [hospital-analytics-and-dashboard-darrel-christofer.streamlit.app](https://hospital-analytics-and-dashboard-darrel-christofer.streamlit.app)
+**Access Live Dashboard:** [hospital-analytics-and-dashboard-darrel-christofer.streamlit.app](https://hospital-analystics-and-dashboard-hcvhza2xgq69neyzwxprvk.streamlit.app/)
 
 **Full Analysis Notebook:** [`hospital_analysis.ipynb`](https://colab.research.google.com/drive/1rG76eUsStV77eWMbE9zc09tYV9IZg55Q?usp=sharing)
 
