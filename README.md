@@ -1,6 +1,10 @@
 # Hospital Operations & Quality Dashboard
 
-A full data analyst portfolio project from raw CSV to a deployed, filterable Streamlit app dashboard analyzing 10,500 hospital stays from 2023-2025 to uncover operational, financial, and patient-quality insights.
+An end-to-end healthcare analytics portfolio project analyzing 10,500 hospital stays from 2023 – 2025 to uncover operational, financial, and patient-quality insights in a deployed, filterable dashboard.
+
+**Tools Used:** Python (pandas, NumPy, Plotly), Streamlit, Jupyter Notebook
+
+**Methods / Metrics:** Data Cleaning, Exploratory Data Analysis (EDA), Readmission Risk Analysis, Pareto Analysis, Dashboarding, 30-Day Readmission Rate, Average Length of Stay, Bed-Days, Revenue
 
 **Access Live Dashboard:** [hospital-analytics-and-dashboard-darrel-christofer.streamlit.app](https://hospital-analystics-and-dashboard-hcvhza2xgq69neyzwxprvk.streamlit.app/)
 
